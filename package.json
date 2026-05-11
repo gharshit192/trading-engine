@@ -1,0 +1,32 @@
+{
+  "name": "trading-engine",
+  "version": "0.1.0",
+  "description": "AI-powered personal trading engine and dashboard",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:all": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "db:init": "cd backend && node ../scripts/init-db.js",
+    "db:seed": "cd backend && node ../scripts/seed-data.js",
+    "docs:sync": "node scripts/docs-sync.js",
+    "setup:hooks": "node scripts/setup-hooks.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "trading",
+    "stocks",
+    "screener",
+    "backtesting",
+    "zerodha",
+    "ai"
+  ],
+  "author": "Harshit Gupta",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
